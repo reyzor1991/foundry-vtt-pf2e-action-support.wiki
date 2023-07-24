@@ -1,0 +1,10 @@
+# Darkvision
+
+https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/fbc66535-15a8-4e5b-8ba5-6d3649e76e61
+
+# Aberrant Whispers
+
+https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/bd02f79d-9217-4f72-bd7b-4e7d426e9838
+
+# Ray of Enfeeblement
+
