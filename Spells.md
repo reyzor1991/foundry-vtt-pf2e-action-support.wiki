@@ -10,3 +10,7 @@ https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/bd0
 
 https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/98a947db-9c05-4465-b206-31ea8710cb4b
 
+# Gravity Weapon
+
+https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/22a9e107-f24a-4e8c-aee4-1339dbc437f2
+
