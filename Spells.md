@@ -8,3 +8,5 @@ https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/bd0
 
 # Ray of Enfeeblement
 
+https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/98a947db-9c05-4465-b206-31ea8710cb4b
+
