@@ -1,4 +1,5 @@
 # Base steps
+- Turn on option in settings
 
 - Create eidolon (need to use [PF2e Companion Compendia](https://foundryvtt.com/packages/pf2e-animal-companions) or create actor with class eidolon)
 
