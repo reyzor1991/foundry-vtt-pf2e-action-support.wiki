@@ -1,4 +1,7 @@
 # Base steps
+
+- Create eidolon (need to use [PF2e Companion Compendia](https://foundryvtt.com/packages/pf2e-animal-companions) or create actor with class eidolon)
+
 - Choose actor(summoner)
 - Target Eidolon of summoner
 - Run macro "Set HP of Summoner to Eidolon"
