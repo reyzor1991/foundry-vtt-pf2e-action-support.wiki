@@ -15,3 +15,7 @@ Eidolon take damage when summoner get it
 
 https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/ea3a59d3-53d6-4dfc-b4c1-8f681e0425fd
 
+
+Restore HP when Rest For The Night
+
+https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/b4be339a-7c83-4bde-a2e4-a5650252e1af
