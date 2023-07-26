@@ -7,7 +7,9 @@
 - Target Eidolon of summoner
 - Run macro "Set HP of Summoner to Eidolon"
 
-After it macro create linked hp bar 
+After it, macro create linked hp bar 
+
+When hero level ups, need to re-run macro to update hp bar
 
 
 Summoner take damage when eidolon get it
