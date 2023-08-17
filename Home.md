@@ -2,6 +2,8 @@ Module which automate work with actions:
 - apply conditions/effects to  targets/actor depending on the roll result
 - delete effects when times out
 
+Some of effects work only when encounter active or ignore encounter setting is on
+
 [List of actions](https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/blob/master/ACTIONS.md)
 
 
