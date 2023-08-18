@@ -13,3 +13,7 @@ https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/8bb
 https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/3d687916-6158-478d-8928-f36dc4953571
 
 
+# Wolf Drag
+
+https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/ec73a9bf-809b-4bc3-88de-9aa5cdc99ce4
+
