@@ -6,6 +6,9 @@
 - Choose actor(summoner)
 - Target Eidolon of summoner
 - Run macro "Set HP of Summoner to Eidolon"
+If you get error check slug of Eidolon class
+<img width="668" alt="Screenshot 2023-08-19 at 20 31 42" src="https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/a2e7a3ad-df05-4bd9-8d75-c5ba55d10c03">
+
 
 After it, macro create linked hp bar 
 
