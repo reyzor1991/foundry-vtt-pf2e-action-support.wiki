@@ -1,4 +1,5 @@
 # Hunt Prey
+When ranger attack not marked npc first attack bonus not added
 
 https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/2f04e083-b62f-4102-b9c8-d21a9ae74945
 
